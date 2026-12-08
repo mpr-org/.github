@@ -18,7 +18,6 @@ Acredito que IA só gera valor quando roda com a disciplina de qualquer sistema 
 | --- | --- | --- |
 | **AI Gateway** | Laboratório do curso "AI Gateway na prática": governança e roteamento de LLMs com LiteLLM | [Repositório aberto](https://github.com/mpr-org/mpr-curso-ai-gateway-na-pratica-publico), 5 aulas publicadas |
 | **AWS multi-conta** | Landing zone com OpenTofu e Terragrunt: organização, identidade, contas de log e de segurança | 9 módulos versionados, 82 testes |
-| **Kubernetes** | Plugin de troubleshooting com agentes de IA e verificador de saúde de addons em Go | 18 agentes especialistas, 22 skills |
 | **Proteção de dados pessoais** | Guarda de PII (LGPD) para agentes de IA e repositórios | 4 camadas: agente, commit, pull request e varredura diária |
 | **IA aplicada ao agro** | AgroNúcleo, agente de IA agronômica | 59 arquivos de teste no agente |
 
